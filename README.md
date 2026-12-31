@@ -13,6 +13,8 @@
 
 Can a small CNN trained on unfiltered Flickr photos tell how old someone is and whether they are male or female? This repository trains two lightweight convolutional neural networks on the [Adience](https://talhassner.github.io/home/projects/Adience/Adience-data.html) benchmark — one for binary gender classification and one for 8-way age-group classification — and compares them against the CNN of [Levi & Hassner (2015)](https://talhassner.github.io/home/projects/cnn_agegender/CVPR2015_CNN_AgeGenderEstimation.pdf), which this project follows.
 
+**Result:** 80.5% gender and 43.0% age accuracy (8 age groups) on Adience, against 84.7% and 50.7% for the Levi & Hassner (2015) benchmark, which trained on about twice as many images.
+
 ## Deliverables
 
 | Artifact | Description |
